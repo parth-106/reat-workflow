@@ -24,7 +24,7 @@ jobs:
       - name: install dependencies
         run: npm ci
 
-      - name: es lint
+      - name: run ESLint in app
         run: npm run lint
 
       - name: run build

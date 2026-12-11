@@ -1,5 +1,7 @@
 name: react workflow
-on: push
+on: 
+  push:
+  pull_request:
 jobs:
   first-job:
     runs-on: windows-latest

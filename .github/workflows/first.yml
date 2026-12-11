@@ -1,0 +1,20 @@
+name: react workflow
+on: push
+jobs:
+  first-job:
+    runs-on: windows-latest
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+
+      # - name: setup node
+      #   uses: actions/setup-node@v4
+      #   with:
+      #     node-version: 24
+      #     cache: npm
+
+      - name: install dependencies
+        run: npm ci
+
+      - name: run build
+        run: npm run build
